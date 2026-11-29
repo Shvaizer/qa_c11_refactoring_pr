@@ -3,8 +3,8 @@
 Необъодимо перенести эту логику в класс CourierAPIClient в api_client.py.
 """
 import os
-import requests # type: ignore
-from dotenv import load_dotenv # type: ignore
+import requests
+from dotenv import load_dotenv
 
 load_dotenv()
 
